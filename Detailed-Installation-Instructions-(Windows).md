@@ -10,7 +10,7 @@ In the Windows search bar, type "anaconda" and right click "Anaconda Prompt" to 
 
 Open an Anaconda prompt and create a new Anaconda environment for using XRDpy
 
-`conda create --name xrd`
+`conda create --name xrd python=3.11`
 
 You can then use this new environment with
 
@@ -18,9 +18,9 @@ You can then use this new environment with
 
 ## Optional package for fast GIWAXS image transforms
 
-The [gixpy](https://github.com/etortorici/gixpy) package is currently only compatible with Windows. It requires a C compiler to 
+The [gixpy](https://github.com/etortorici/gixpy) package is currently only compatible with Windows. It requires a C compiler to install; there are two options: install the [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) or install [Visual Studio](https://visualstudio.microsoft.com/downloads/). Either way, for the install you will need to select the "Desktop development with C++". After installing one of these you can simply pip install the package:
 
-## Optional step for GPU users
+`pip install -U gixpy`
 
 # Set up VS Code
 
@@ -56,6 +56,22 @@ Download and install Github Desktop
 
 https://desktop.github.com/
 
+Open the application and select "File->Clone Repository" and then select the "URL" tab. In the "Repository URL or GitHub username and repository" text box, enter `UCBoulder/XRDpy`. The "Local path" should be to where you prefer to clone your repositories. It is typical to have a specific directory (often in your Documents directory) called "Git" or "GitHub" where you can organize your repositories. *DO NOT* clone XRDpy directly to your Documents folder (the install will create a folder called XRDpy in your Documents for storing certain useful files).
 
+# Install XRDpy
 
+The installation requires [pyyaml](https://pyyaml.org/), so start with
 
+`pip install -U pyyaml`
+
+Then you can install XRDpy with
+
+`pip install -U [path\to\XRDpy]`
+
+where `[path\to\XRDpy]` is the file path to XRDpy wherever you cloned it.
+
+## Optional step for computers with GPUs
+
+For pyFAI to leverage the GPU, you need to finish with this last step
+
+`pip install pyFAI[gui] --upgrade`
