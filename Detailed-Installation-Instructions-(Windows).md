@@ -12,6 +12,16 @@ Open an Anaconda prompt and create a new Anaconda environment for using XRDpy
 
 `conda create --name xrd`
 
+You can then use this new environment with
+
+`conda activate xrd`
+
+## Optional package for fast GIWAXS image transforms
+
+The [gixpy](https://github.com/etortorici/gixpy) package is currently only compatible with Windows. It requires a C compiler to 
+
+## Optional step for GPU users
+
 # Set up VS Code
 
 This is the preferred IDE for Jupyter Notebooks (it can also be used to edit LaTeX, markdown, Python, C, etc)
