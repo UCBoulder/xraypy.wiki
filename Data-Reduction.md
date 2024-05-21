@@ -1,0 +1,3 @@
+After using `WAXS`/`SAXS` or `GIWAXS`/`GISAXS` a Jupyter Notebook template will be copied from Documents/XRDpy/Jupyter-Notebooks to the data directory. The notebook can be run to reduce the data to a line plot of intensity vs $q$.
+
+Jupyter Notebooks can be run in a number of ways. The easiest way is using the VS Code IDE (this should have been installed if you followed along the [installation instructions](https://github.com/UCBoulder/XRDpy/wiki/Detailed-Installation-Instructions-(Windows)),
